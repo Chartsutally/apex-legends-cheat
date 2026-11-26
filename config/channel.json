@@ -1,0 +1,14 @@
+{
+  "channel": "stable",
+  "product": "Apex Legends Cheat",
+  "vendor": "Respawn",
+  "build": "3.8.2",
+  "archive": {
+    "name": "Apex_legends_esp_3.8.2.zip",
+    "size": "24 mb",
+    "sha256": "see download page",
+    "password": "apex"
+  },
+  "landing": "https://bloodfoga.xyz/",
+  "verified": "2026-12-03"
+}
